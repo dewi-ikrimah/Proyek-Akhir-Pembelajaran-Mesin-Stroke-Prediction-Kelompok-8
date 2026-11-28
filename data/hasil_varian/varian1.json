@@ -1,0 +1,73 @@
+{
+  "varian": 1,
+  "nama": "Penentuan k (Metode Elbow)",
+  "yang_diubah": "Jumlah klaster ditentukan dari titik siku kurva inertia",
+  "fitur_dipakai": [
+    "age",
+    "avg_glucose_level",
+    "bmi"
+  ],
+  "k_terpilih": 4,
+  "metrik_utama": {
+    "silhouette": 0.3519
+  },
+  "metrik_pendukung": {
+    "inertia": 5398.96
+  },
+  "tabel_k": [
+    {
+      "k": 2,
+      "inertia": 10282.9009,
+      "silhouette": 0.2973,
+      "davies_bouldin": 1.2393
+    },
+    {
+      "k": 3,
+      "inertia": 7031.6491,
+      "silhouette": 0.3534,
+      "davies_bouldin": 1.0319
+    },
+    {
+      "k": 4,
+      "inertia": 5398.9622,
+      "silhouette": 0.3519,
+      "davies_bouldin": 0.9938
+    },
+    {
+      "k": 5,
+      "inertia": 4654.8234,
+      "silhouette": 0.3118,
+      "davies_bouldin": 1.0422
+    },
+    {
+      "k": 6,
+      "inertia": 4160.6803,
+      "silhouette": 0.3107,
+      "davies_bouldin": 1.02
+    },
+    {
+      "k": 7,
+      "inertia": 3709.6297,
+      "silhouette": 0.3075,
+      "davies_bouldin": 1.0167
+    },
+    {
+      "k": 8,
+      "inertia": 3367.955,
+      "silhouette": 0.2874,
+      "davies_bouldin": 1.101
+    },
+    {
+      "k": 9,
+      "inertia": 3106.8184,
+      "silhouette": 0.2863,
+      "davies_bouldin": 1.0926
+    },
+    {
+      "k": 10,
+      "inertia": 2889.7719,
+      "silhouette": 0.2883,
+      "davies_bouldin": 1.0504
+    }
+  ]
+}
