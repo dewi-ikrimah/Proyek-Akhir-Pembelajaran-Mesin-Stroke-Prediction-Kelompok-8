@@ -1,92 +1,173 @@
 {
   "varian": 3,
-  "nama": "Penentuan k dengan Davies-Bouldin Index",
-  "kriteria": "Davies-Bouldin Index terendah",
-  "pemeriksa_silang": "Calinski-Harabasz Index tertinggi",
-  "fitur_dipakai": [
-    "id",
-    "age",
-    "hypertension",
-    "heart_disease",
-    "avg_glucose_level",
-    "bmi"
-  ],
-  "k_terpilih": 5,
-  "k_menurut_calinski_harabasz": 4,
-  "kedua_indeks_sepakat": false,
-  "tafsiran": "pemisahan sedang, masih dapat dipertanggungjawabkan",
-  "catatan": "Kedua indeks berbeda: DBI menunjuk k=5, Calinski-Harabasz menunjuk k=4. Selisihnya perlu dijelaskan, bukan diabaikan. Pada k=4 nilai DBI adalah 1.2467, selisih +0.0750 dari nilai terendah. Calinski-Harabasz cenderung naik pada k kecil karena pembaginya ikut mengecil, sehingga pada data yang strukturnya lemah ia sering memuncak lebih awal daripada DBI.",
-  "metrik_utama": {
-    "davies_bouldin": 1.1717
+  "nama": "Pemilihan fitur: Himpunan A vs Himpunan B",
+  "kriteria": "DBI, Calinski-Harabasz, Silhouette, dan inertia untuk setiap k",
+  "himpunan": {
+    "A": [
+      "age",
+      "avg_glucose_level",
+      "bmi"
+    ],
+    "B": [
+      "age",
+      "avg_glucose_level",
+      "bmi",
+      "hypertension",
+      "heart_disease"
+    ]
   },
-  "metrik_pendukung": {
-    "calinski_harabasz": 1834.9,
-    "silhouette": 0.2571,
-    "inertia": 8698.41
-  },
-  "tabel_k": [
-    {
-      "k": 2,
-      "inertia": 15389.4164,
-      "silhouette": 0.2243,
-      "davies_bouldin": 1.589,
-      "calinski_harabasz": 1676.3768
+  "k_terpilih": 4,
+  "k_terpilih_A": 4,
+  "k_terpilih_B": 3,
+  "cara_menetapkan_k": "k yang ditunjuk paling banyak kriteria (DBI, Calinski-Harabasz, Silhouette, titik siku inertia)",
+  "k_per_kriteria": {
+    "A": {
+      "Davies-Bouldin (terendah)": 4,
+      "Calinski-Harabasz (tertinggi)": 4,
+      "Silhouette (tertinggi)": 3,
+      "Elbow / titik siku inertia": 4
     },
-    {
-      "k": 3,
-      "inertia": 12082.7095,
-      "silhouette": 0.2576,
-      "davies_bouldin": 1.4015,
-      "calinski_harabasz": 1766.1884
-    },
-    {
-      "k": 4,
-      "inertia": 9836.0619,
-      "silhouette": 0.2649,
-      "davies_bouldin": 1.2467,
-      "calinski_harabasz": 1834.8718
-    },
-    {
-      "k": 5,
-      "inertia": 8698.4053,
-      "silhouette": 0.2571,
-      "davies_bouldin": 1.1717,
-      "calinski_harabasz": 1722.7575
-    },
-    {
-      "k": 6,
-      "inertia": 7716.3426,
-      "silhouette": 0.2522,
-      "davies_bouldin": 1.194,
-      "calinski_harabasz": 1683.2209
-    },
-    {
-      "k": 7,
-      "inertia": 7078.367,
-      "silhouette": 0.2512,
-      "davies_bouldin": 1.2454,
-      "calinski_harabasz": 1605.4679
-    },
-    {
-      "k": 8,
-      "inertia": 6563.4596,
-      "silhouette": 0.2575,
-      "davies_bouldin": 1.1966,
-      "calinski_harabasz": 1540.9623
-    },
-    {
-      "k": 9,
-      "inertia": 6065.9586,
-      "silhouette": 0.2504,
-      "davies_bouldin": 1.2274,
-      "calinski_harabasz": 1510.9341
-    },
-    {
-      "k": 10,
-      "inertia": 5645.9528,
-      "silhouette": 0.2461,
-      "davies_bouldin": 1.2218,
-      "calinski_harabasz": 1484.8324
+    "B": {
+      "Davies-Bouldin (terendah)": 3,
+      "Calinski-Harabasz (tertinggi)": 6,
+      "Silhouette (tertinggi)": 3,
+      "Elbow / titik siku inertia": 5
     }
-  ]
+  },
+  "catatan_k": {
+    "A": "suara terbanyak",
+    "B": "suara terbanyak"
+  },
+  "tabel_k": {
+    "A": [
+      {
+        "k": 2,
+        "inertia": 10282.9009,
+        "silhouette": 0.2973,
+        "davies_bouldin": 1.2393,
+        "calinski_harabasz": 2507.1396
+      },
+      {
+        "k": 3,
+        "inertia": 7031.6491,
+        "silhouette": 0.3534,
+        "davies_bouldin": 1.0319,
+        "calinski_harabasz": 3013.4961
+      },
+      {
+        "k": 4,
+        "inertia": 5398.9622,
+        "silhouette": 0.3519,
+        "davies_bouldin": 0.9938,
+        "calinski_harabasz": 3130.7255
+      },
+      {
+        "k": 5,
+        "inertia": 4654.8234,
+        "silhouette": 0.3118,
+        "davies_bouldin": 1.0422,
+        "calinski_harabasz": 2926.9121
+      },
+      {
+        "k": 6,
+        "inertia": 4160.6803,
+        "silhouette": 0.3107,
+        "davies_bouldin": 1.02,
+        "calinski_harabasz": 2740.3377
+      },
+      {
+        "k": 7,
+        "inertia": 3709.6297,
+        "silhouette": 0.3075,
+        "davies_bouldin": 1.0167,
+        "calinski_harabasz": 2664.2035
+      },
+      {
+        "k": 8,
+        "inertia": 3367.955,
+        "silhouette": 0.2874,
+        "davies_bouldin": 1.101,
+        "calinski_harabasz": 2588.7456
+      },
+      {
+        "k": 9,
+        "inertia": 3106.8184,
+        "silhouette": 0.2863,
+        "davies_bouldin": 1.0926,
+        "calinski_harabasz": 2508.6765
+      },
+      {
+        "k": 10,
+        "inertia": 2889.7719,
+        "silhouette": 0.2883,
+        "davies_bouldin": 1.0504,
+        "calinski_harabasz": 2439.4619
+      }
+    ],
+    "B": [
+      {
+        "k": 2,
+        "inertia": 19328.6136,
+        "silhouette": 0.4846,
+        "davies_bouldin": 1.4363,
+        "calinski_harabasz": 1644.1346
+      },
+      {
+        "k": 3,
+        "inertia": 14858.3075,
+        "silhouette": 0.4896,
+        "davies_bouldin": 0.8284,
+        "calinski_harabasz": 1837.4392
+      },
+      {
+        "k": 4,
+        "inertia": 10636.549,
+        "silhouette": 0.3266,
+        "davies_bouldin": 1.018,
+        "calinski_harabasz": 2386.3663
+      },
+      {
+        "k": 5,
+        "inertia": 8375.2209,
+        "silhouette": 0.3557,
+        "davies_bouldin": 0.9248,
+        "calinski_harabasz": 2617.1623
+      },
+      {
+        "k": 6,
+        "inertia": 6994.4101,
+        "silhouette": 0.3528,
+        "davies_bouldin": 0.9168,
+        "calinski_harabasz": 2708.0987
+      },
+      {
+        "k": 7,
+        "inertia": 6329.7315,
+        "silhouette": 0.3177,
+        "davies_bouldin": 0.9549,
+        "calinski_harabasz": 2582.5524
+      },
+      {
+        "k": 8,
+        "inertia": 5758.6911,
+        "silhouette": 0.3204,
+        "davies_bouldin": 0.9635,
+        "calinski_harabasz": 2504.9376
+      },
+      {
+        "k": 9,
+        "inertia": 5192.4577,
+        "silhouette": 0.3254,
+        "davies_bouldin": 0.9742,
+        "calinski_harabasz": 2499.8969
+      },
+      {
+        "k": 10,
+        "inertia": 4732.0032,
+        "silhouette": 0.3272,
+        "davies_bouldin": 0.9649,
+        "calinski_harabasz": 2493.0497
+      }
+    ]
+  }
 }
