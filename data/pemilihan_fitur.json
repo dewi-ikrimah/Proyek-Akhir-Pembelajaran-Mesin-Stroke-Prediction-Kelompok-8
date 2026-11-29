@@ -1,0 +1,80 @@
+{
+  "k_terpilih": 4,
+  "asal_k": "2 dari 3 kriteria menunjuk k ini",
+  "himpunan_A": {
+    "fitur": [
+      "age",
+      "hypertension",
+      "heart_disease",
+      "avg_glucose_level",
+      "bmi"
+    ],
+    "silhouette": 0.3266,
+    "davies_bouldin": 1.018,
+    "inertia": 10636.55
+  },
+  "himpunan_B": {
+    "fitur": [
+      "age",
+      "avg_glucose_level",
+      "bmi"
+    ],
+    "silhouette": 0.3519,
+    "davies_bouldin": 0.9938,
+    "inertia": 5398.96
+  },
+  "dibuang_kembar": [],
+  "dibuang_datar": [],
+  "dibuang_keputusan_kelompok": [
+    "hypertension",
+    "heart_disease"
+  ],
+  "himpunan_terpilih": "B",
+  "fitur_terpilih": [
+    "age",
+    "avg_glucose_level",
+    "bmi"
+  ],
+  "metrik_utama": {
+    "silhouette": 0.3519
+  },
+  "metrik_pendukung": {
+    "inertia": 5398.96,
+    "davies_bouldin": 0.9938
+  },
+  "catatan": "Himpunan A (5 fitur) dibandingkan dengan Himpunan B (3 fitur kontinu: age, avg_glucose_level, bmi) pada k yang sama. Tiga fitur memberi Silhouette dan Davies-Bouldin yang lebih baik, dan aplikasi web hanya perlu tiga isian. hypertension dan heart_disease tidak ikut membentuk klaster, tetapi tetap dapat dipakai untuk menafsirkan profil.",
+  "jumlah_anggota": {
+    "0": 1710,
+    "1": 1007,
+    "2": 839,
+    "3": 1554
+  },
+  "profil_relatif": {
+    "0": {
+      "age": 0.75,
+      "avg_glucose_level": -0.44,
+      "bmi": -0.18
+    },
+    "1": {
+      "age": -0.08,
+      "avg_glucose_level": -0.4,
+      "bmi": 1.25
+    },
+    "2": {
+      "age": 0.69,
+      "avg_glucose_level": 1.87,
+      "bmi": 0.49
+    },
+    "3": {
+      "age": -1.14,
+      "avg_glucose_level": -0.27,
+      "bmi": -0.87
+    }
+  },
+  "nama_otomatis": {
+    "0": "age tinggi, avg_glucose_level rendah",
+    "1": "bmi tinggi, avg_glucose_level rendah",
+    "2": "avg_glucose_level tinggi, age tinggi",
+    "3": "age rendah, bmi rendah"
+  }
+}
