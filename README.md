@@ -148,8 +148,3 @@ Model final memakai **k = 4**. Elbow (Varian 1) dan Davies-Bouldin (Varian 3, ni
 4. Jalankan `04_perbandingan.ipynb` setelah ketiga berkas json tersedia.
 
 Pustaka yang digunakan: `pandas`, `numpy`, `matplotlib`, `seaborn`, `scikit-learn`, `joblib`.
-
-## Referensi
-
-- Kaggle: Stroke Prediction Dataset (fedesoriano), https://www.kaggle.com/datasets/fedesoriano/stroke-prediction-dataset
-- Modul dan panduan Proyek Akhir Pembelajaran Mesin (INF62325), Program Studi S1 Informatika, UIN Siber Syekh Nurjati Cirebon.
