@@ -1,6 +1,6 @@
 # Proyek Akhir Klasterisasi: Segmentasi Pasien pada Stroke Prediction Dataset
 
-Proyek Akhir mata kuliah **Pembelajaran Mesin (INF62325)**, Program Studi S1 Informatika, Kelas 5B.
+Proyek Akhir mata kuliah **Pembelajaran Mesin**, Program Studi Informatika, Kelas 5B.
 Universitas Islam Negeri Siber Syekh Nurjati Cirebon.
 Dosen pengampu: Ardi Susanto, S.Kom., M.Cs.
 
