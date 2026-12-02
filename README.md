@@ -8,9 +8,9 @@ Dosen pengampu: Ardi Susanto, S.Kom., M.Cs.
 
 | Nama | NIM | Bagian | Yang dikerjakan |
 |---|---|---|---|
-| Istafty Keva Yuftika | 2488010007 | Anggota 1, Varian 1 | Penentuan k dengan Metode Elbow |
-| Dewi Ikrimah | 2488010049 | Anggota 2, Varian 2 | Validasi k dengan Silhouette Score |
-| Muhammad Dhiyaul Haque | 2488010041 | Anggota 3, Varian 3 | Pemilihan fitur: membandingkan Himpunan A dan B dengan Davies-Bouldin, Calinski-Harabasz, Silhouette, dan inertia untuk k = 2 sampai 10 |
+| Istafty Keva Yuftika | 2488010007 | Varian 1 | Penentuan k dengan Metode Elbow |
+| Dewi Ikrimah | 2488010049 | Varian 2 | Validasi k dengan Silhouette Score |
+| Muhammad Dhiyaul Haque | 2488010041 | Varian 3 | Pemilihan fitur: membandingkan Himpunan A dan B dengan Davies-Bouldin, Calinski-Harabasz untuk k = 2 sampai 10 |
 
 Perbandingan tiga kriteria dan pemilihan himpunan fitur final dikerjakan bersama oleh kelompok (Bagian 5).
 
