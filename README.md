@@ -49,20 +49,20 @@ Proyek ini menerapkan K-Means untuk mengelompokkan pasien pada Stroke Prediction
 
 ```
 proyek-akhir-klastering/
-├── app.py                             <- baru: aplikasi Streamlit (wajib di akar)
-├── requirements.txt                   <- baru: daftar pustaka aplikasi
-├── alat.py                            <- fungsi bersama
-├── README.md                          <- diperbarui: + URL aplikasi, nama dan tafsiran segmen
-├── model/                             <- baru: seluruh folder wajib terunggah
-│   ├── model.pkl                      <- model K-Means terlatih
-│   ├── scaler.pkl                     <- StandardScaler terlatih
-│   ├── fitur.pkl                      <- urutan fitur
-│   └── segmen.json                    <- nama segmen, profil, label, satuan, saran tindakan
+├── app.py                             
+├── requirements.txt                   
+├── alat.py                            
+├── README.md                          
+├── model/                             
+│   ├── model.pkl                      
+│   ├── scaler.pkl                     
+│   ├── fitur.pkl                      
+│   └── segmen.json                    
 ├── data/
 │   ├── raw.csv
 │   ├── data_bersih.csv
-│   ├── hasil_klaster.csv              <- baru (Bagian 6)
-│   ├── contoh_nilai_masukan.csv       <- baru (Bagian 6, untuk menguji form)
+│   ├── hasil_klaster.csv              
+│   ├── contoh_nilai_masukan.csv       
 │   ├── tabel_perbandingan.md
 │   ├── tabel_perbandingan.csv
 │   ├── keputusan_k.json
@@ -84,8 +84,8 @@ proyek-akhir-klastering/
 │   ├── 03_varian_2.ipynb
 │   ├── 03_varian_3.ipynb
 │   ├── 04_perbandingan.ipynb
-│   ├── 05_model_final.ipynb           <- baru (Bagian 6)
-│   └── 06_aplikasi.ipynb              <- baru (Bagian 7)
+│   ├── 05_model_final.ipynb           
+│   └── 06_aplikasi.ipynb              
 └── laporan/
     └── proposal.pdf
 ```
