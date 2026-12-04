@@ -21,8 +21,8 @@ Cara kerja aplikasi:
 
 | Nama | NIM | Bagian | Yang dikerjakan |
 |---|---|---|---|
-| Istafty Keva Yuftika | 2488010007 | Varian 1 | Penentuan k dengan Metode Elbow |
-| Dewi Ikrimah | 2488010049 | Varian 2 | Validasi k dengan Silhouette Score |
+| Istafty Keva Yuftika | 2488010007 | Varian 1 | Penentuan k dengan Metode Elbow untuk k = 2 sampai 10 |
+| Dewi Ikrimah | 2488010049 | Varian 2 | Validasi k dengan Silhouette Score untuk k = 2 sampai 10 |
 | Muhammad Dhiyaul Haque | 2488010041 | Varian 3 | Pemilihan fitur: membandingkan Himpunan A dan B dengan Davies-Bouldin, Calinski-Harabasz untuk k = 2 sampai 10 |
 
 Perbandingan tiga kriteria, pemilihan himpunan fitur final, model final, dan aplikasi web dikerjakan bersama oleh kelompok (Bagian 5 sampai 7).
@@ -99,7 +99,7 @@ Pada klastering tidak ada pemisahan data latih dan data uji, karena tidak ada la
 1. **Memuat data.** `raw.csv` dibaca dan diperiksa bentuknya (5.110 baris, 12 kolom).
 2. **Pembersihan data (sekali atas seluruh data).** Membuang duplikat (tidak ada), memisahkan kolom identitas (`id`) dan label (`stroke`), membuang kolom kategorikal, mengisi 201 nilai kosong `bmi` dengan median, lalu membatasi (bukan membuang) pencilan dengan IQR x 1,5 hanya pada kolom kontinu (`age`, `avg_glucose_level`, `bmi`). Kolom biner (`hypertension`, `heart_disease`) tidak dibatasi, karena pembatasan IQR pada kolom biner yang timpang mengubah seluruh nilai 1 menjadi 0. Hasilnya disimpan sebagai `data_bersih.csv` dan dipakai ketiga varian apa adanya.
 3. **Penskalaan.** StandardScaler dipakai pada tiap varian karena K-Means berbasis jarak Euclidean dan peka terhadap perbedaan skala. Rentang fitur sangat berbeda (usia sekitar 0,08 sampai 82, glukosa sekitar 55 sampai 272, BMI sekitar 10 sampai 98).
-4. **Tiga varian eksperimen** berjalan di atas data, fitur, penskalaan, dan SEED yang sama. Hanya kriterianya yang berbeda: Elbow (Varian 1), Silhouette (Varian 2), dan Davies-Bouldin beserta Calinski-Harabasz pada kedua himpunan fitur (Varian 3).
+4. **Tiga varian eksperimen** berjalan di atas data, fitur, penskalaan, dan SEED yang sama. Hanya kriterianya yang berbeda: Elbow (Varian 1), Silhouette (Varian 2), dan Davies-Bouldin beserta Calinski-Harabasz pada kedua himpunan fitur (Varian 3). Ketiga varian menguji k yang sama, yaitu k = 2 sampai 10.
 5. **Bagian 5 (kelompok).** Membandingkan ketiga kriteria untuk menetapkan k, lalu membandingkan Himpunan A dan B pada k yang sama untuk memilih himpunan fitur final.
 6. **Bagian 6 (kelompok).** Model dilatih ulang pada himpunan fitur final, lalu model, scaler, dan urutan fitur disimpan dengan joblib ke folder `model/`. Pemeriksaan muat ulang memastikan hasil prediksi model yang disimpan sama persis dengan model di memori.
 7. **Interpretasi.** Tiap klaster diprofilkan (simpangan rata-rata fitur terhadap rata-rata seluruh data) lalu diberi nama.
@@ -113,8 +113,8 @@ Tabel dibangun dari `varian1.json`, `varian2.json`, dan `varian3.json` (disimpan
 
 | Varian | Dikerjakan | Kriteria | Cara memilih k | k terpilih | Silhouette | Davies-Bouldin | Inertia |
 |---|---|---|---|---|---|---|---|
-| Varian 1 | Anggota 1 | Metode Elbow | titik siku kurva inertia | 4 | 0,3519 | 0,9938 | 5.398,96 |
-| Varian 2 | Anggota 2 | Silhouette Score | nilai tertinggi | 3 | 0,3534 | 1,0319 | 7.031,65 |
+| Varian 1 | Anggota 1 | Metode Elbow (k = 2 sampai 10) | titik siku kurva inertia | 4 | 0,3519 | 0,9938 | 5.398,96 |
+| Varian 2 | Anggota 2 | Silhouette Score (k = 2 sampai 10) | nilai tertinggi | 3 | 0,3534 | 1,0319 | 7.031,65 |
 | Varian 3 | Anggota 3 | Davies-Bouldin Index | nilai terendah | 4 | 0,3519 | 0,9938 | 5.398,96 |
 
 Dua dari tiga kriteria menunjuk k = 4. **k yang dipakai untuk model final: 4.** Kolom inertia tidak dibandingkan antarbaris yang nilai k-nya berbeda, karena inertia selalu turun ketika k bertambah.
