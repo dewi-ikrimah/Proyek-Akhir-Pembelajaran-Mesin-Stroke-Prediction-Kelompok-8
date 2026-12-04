@@ -157,21 +157,21 @@ Pemeriksaan kembar dan datar tidak membuang fitur apa pun dari Himpunan B (tidak
 Satuan profil: simpangan baku terhadap rata-rata seluruh data (di atas +0,5 jauh lebih tinggi, di bawah -0,5 jauh lebih rendah). Rata-rata seluruh data: usia 43,2 tahun, glukosa 101,0 mg/dL, BMI 28,7 kg/m2.
 
 | Klaster | Jumlah (persen) | age | avg_glucose_level | bmi | Nama segmen |
-|---|---|---|---|---|---|
-| 0 | 1.710 (33,5) | +0,75 | -0,44 | -0,18 | Usia lanjut dengan glukosa rendah |
-| 1 | 1.007 (19,7) | -0,08 | -0,40 | +1,25 | Usia menengah dengan BMI tinggi |
-| 2 | 839 (16,4) | +0,69 | +1,87 | +0,49 | Usia lanjut dengan glukosa tinggi |
-| 3 | 1.554 (30,4) | -1,14 | -0,27 | -0,87 | Usia muda dengan BMI rendah |
+|---|---:|---:|---:|---:|---|
+| 0 | 1.710 (33,5) | +0,75 | -0,44 | -0,18 | Pasien usia di atas rata-rata dengan glukosa di bawah rata-rata |
+| 1 | 1.007 (19,7) | -0,08 | -0,40 | +1,25 | Pasien ber-BMI tinggi dengan glukosa di bawah rata-rata |
+| 2 | 839 (16,4) | +0,69 | +1,87 | +0,49 | Pasien usia di atas rata-rata dengan glukosa tinggi |
+| 3 | 1.554 (30,4) | -1,14 | -0,27 | -0,87 | Pasien muda dengan BMI rendah |
 
 ### Tafsiran dan saran tindakan tiap segmen
 
 Rata-rata nilai asli tiap segmen ditampilkan di samping tafsirannya. Perbandingan "tinggi" dan "rendah" selalu terhadap rata-rata data pelatihan, bukan terhadap standar medis.
 
-| Segmen | Rata-rata asli (usia, glukosa, BMI) | Tafsiran | Saran tindakan (ilustratif) |
+| Segmen | Rata-rata asli (usia, glukosa, BMI) | Tafsiran | Saran tindakan |
 |---|---|---|---|
-| 0 | 60,1 tahun, 86,5 mg/dL, 27,4 kg/m2 | Kelompok terbesar. Usianya di atas rata-rata, glukosanya di bawah rata-rata, dan BMI dekat rata-rata. | Pemeriksaan kesehatan berkala sesuai usia dan pertahankan pola hidup sehat. |
-| 1 | 41,4 tahun, 87,5 mg/dL, 37,6 kg/m2 | Usia dekat rata-rata, glukosa di bawah rata-rata, dan BMI jauh di atas rata-rata. Ciri pembedanya adalah BMI. | Anjurkan edukasi pengaturan berat badan dan aktivitas fisik. |
-| 2 | 58,9 tahun, 163,0 mg/dL, 32,2 kg/m2 | Kelompok terkecil. Usia dan BMI di atas rata-rata, glukosa jauh di atas rata-rata. Ciri pembedanya adalah glukosa. | Anjurkan pemeriksaan kadar gula darah dan konsultasi ke tenaga kesehatan. |
+| 0 | 60,1 tahun, 86,5 mg/dL, 27,4 kg/m2 | Usia di atas rata-rata, glukosa di bawah rata-rata, dan BMI dekat rata-rata. | Anjurkan pemeriksaan kesehatan rutin sesuai usia. |
+| 1 | 41,4 tahun, 87,5 mg/dL, 37,6 kg/m2 | BMI jauh di atas rata-rata dan glukosa di bawah rata-rata. Ciri pembedanya adalah BMI. | Anjurkan pemantauan berat badan dan gaya hidup sehat. |
+| 2 | 58,9 tahun, 163,0 mg/dL, 32,2 kg/m2 | Usia di atas rata-rata, glukosa jauh di atas rata-rata, dan BMI di atas rata-rata. Ciri pembedanya adalah glukosa. | Anjurkan pemeriksaan kadar gula darah secara berkala dan konsultasi dengan tenaga kesehatan. |
 | 3 | 17,4 tahun, 92,2 mg/dL, 22,5 kg/m2 | Kelompok paling muda dengan BMI terendah. | Edukasi gaya hidup sehat sejak dini. |
 
 Rekomendasi bersifat ilustratif pada tingkat segmen, bukan saran klinis atau penilaian risiko terhadap orang nyata.

@@ -14,10 +14,10 @@
   "himpunan_fitur": "A",
   "versi_sklearn": "1.6.1",
   "nama_segmen": {
-    "0": "Usia lanjut dengan glukosa rendah",
-    "1": "Usia menengah dengan BMI tinggi",
-    "2": "Usia lanjut dengan glukosa tinggi",
-    "3": "Usia muda dengan BMI rendah"
+    "0": "Pasien usia di atas rata-rata dengan glukosa di bawah rata-rata",
+    "1": "Pasien ber-BMI tinggi dengan glukosa di bawah rata-rata",
+    "2": "Pasien usia di atas rata-rata dengan glukosa tinggi",
+    "3": "Pasien muda dengan BMI rendah"
   },
   "profil_relatif": {
     "0": {
@@ -75,9 +75,9 @@
   ],
   "keterbatasan": "Model ini dibuat untuk latihan metode klastering, bukan untuk keputusan nyata. Keluarannya adalah nomor segmen berdasarkan kemiripan pola, bukan prediksi, bukan skor, dan bukan penilaian kelayakan. Hasilnya juga bukan diagnosis medis dan tidak menggantikan pemeriksaan oleh tenaga kesehatan.",
   "tindakan_disarankan": {
-    "0": "Pemeriksaan kesehatan berkala sesuai usia dan pertahankan pola hidup sehat.",
-    "1": "Edukasi pengaturan berat badan dan aktivitas fisik.",
-    "2": "Anjurkan pemeriksaan kadar gula darah dan konsultasi ke tenaga kesehatan",
+    "0": "Anjurkan pemeriksaan kesehatan rutin sesuai usia.",
+    "1": "Anjurkan pemantauan berat badan dan gaya hidup sehat.",
+    "2": "Anjurkan pemeriksaan kadar gula darah secara berkala dan konsultasi dengan tenaga kesehatan.",
     "3": "Edukasi gaya hidup sehat sejak dini"
   },
   "nama_diisi_manual": true
