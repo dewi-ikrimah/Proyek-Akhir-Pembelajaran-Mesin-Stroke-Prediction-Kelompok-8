@@ -4,7 +4,7 @@ Proyek Akhir mata kuliah Pembelajaran Mesin, Program Studi Informatika, Kelas 5B
 
 ## Aplikasi Web
 
-**Coba aplikasinya: https://kmeans-stroke-prediction.streamlit.app/**
+**Link aplikasinya: https://kmeans-stroke-prediction.streamlit.app/**
 
 Aplikasi dapat dibuka siapa saja tanpa akun. Pengguna mengisi tiga nilai untuk **satu** pasien (usia, kadar glukosa rata-rata, dan BMI), lalu menekan tombol **Tentukan segmen**. Aplikasi menampilkan nama segmen, ciri khasnya, posisi nilai yang diisi terhadap rata-rata seluruh pasien, dan saran tindakan pada tingkat segmen.
 
